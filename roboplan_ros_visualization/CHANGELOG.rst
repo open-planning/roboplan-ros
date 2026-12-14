@@ -2,8 +2,8 @@
 Changelog for package roboplan_ros_visualization
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Forthcoming
------------
+0.9.0 (2026-12-14)
+------------------
 * Add q_reference to markerFromJointTrajectory (`#96 <https://github.com/open-planning/roboplan-ros/issues/96>`_)
 * Export roboplan_ros_visualizer; add missing deps (`#98 <https://github.com/open-planning/roboplan-ros/issues/98>`_)
 * Pull create_geometry_marker out of RoboplanVisualizer (`#97 <https://github.com/open-planning/roboplan-ros/issues/97>`_)

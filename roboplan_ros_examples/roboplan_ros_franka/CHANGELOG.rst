@@ -2,8 +2,8 @@
 Changelog for package roboplan_ros_franka
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Forthcoming
------------
+0.9.0 (2026-12-14)
+------------------
 * Convert continuous, planar and floating joints in trajectory conversions (`#94 <https://github.com/open-planning/roboplan-ros/issues/94>`_)
 * Contributors: Michela Cavuoto
 

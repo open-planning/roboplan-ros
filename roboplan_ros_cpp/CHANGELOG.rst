@@ -2,8 +2,8 @@
 Changelog for package roboplan_ros_cpp
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Forthcoming
------------
+0.9.0 (2026-12-14)
+------------------
 * Support multi-DOF joints in joint state conversion (`#100 <https://github.com/open-planning/roboplan-ros/issues/100>`_)
 * Convert continuous, planar and floating joints in trajectory conversions (`#94 <https://github.com/open-planning/roboplan-ros/issues/94>`_)
 * Keep joints missing from the JointState in fromJointState (`#93 <https://github.com/open-planning/roboplan-ros/issues/93>`_)
