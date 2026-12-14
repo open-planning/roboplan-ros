@@ -137,13 +137,11 @@ CMAKE_PREFIX_PATH = '%CONDA_PREFIX%\Library;%CMAKE_PREFIX_PATH%'
 # conda-forge (features without channels inherit the workspace channels).
 rolling = { features = ["rolling", "ros2"] }
 lyrical = { features = ["lyrical", "ros2"] }
-kilted = { features = ["kilted", "ros2"] }
 jazzy = { features = ["jazzy", "ros2"] }
 
 # Same as above, but building against prebuilt RoboPlan core from conda-forge.
 rolling-conda-roboplan = { features = ["rolling", "ros2", "conda-roboplan"] }
 lyrical-conda-roboplan = { features = ["lyrical", "ros2", "conda-roboplan"] }
-kilted-conda-roboplan = { features = ["kilted", "ros2", "conda-roboplan"] }
 jazzy-conda-roboplan = { features = ["jazzy", "ros2", "conda-roboplan"] }
 
 ################################
@@ -207,19 +205,6 @@ tinyxml2 = "*"
 
 [feature.lyrical.activation.env]
 ROS_DISTRO = "lyrical"
-
-##################
-## ROS 2 Kilted ##
-##################
-[feature.kilted]
-channels = ["https://prefix.dev/robostack-kilted"]
-
-[feature.kilted.dependencies]
-ros2-tinyxml2-vendor = "*"
-ros2-tl-expected = "*"
-
-[feature.kilted.activation.env]
-ROS_DISTRO = "kilted"
 
 #################
 ## ROS 2 Jazzy ##
