@@ -12,7 +12,7 @@ platforms = [
     { platform = "osx-arm64", macos = "14.0" },
     "win-64",
 ]
-version = "0.8.0"
+version = "0.9.0"
 
 [tasks]
 # Clones the matching RoboPlan release (if the folder does not exist) and sets up colcon mixins.
@@ -135,9 +135,9 @@ CMAKE_PREFIX_PATH = '%CONDA_PREFIX%\Library;%CMAKE_PREFIX_PATH%'
 [environments]
 # The distro feature comes first so its RoboStack channel takes priority over
 # conda-forge (features without channels inherit the workspace channels).
-rolling = { features = ["rolling", "ros2"] }
-lyrical = { features = ["lyrical", "ros2"] }
-jazzy = { features = ["jazzy", "ros2"] }
+rolling = { features = ["rolling", "ros2", "source-roboplan"] }
+lyrical = { features = ["lyrical", "ros2", "source-roboplan"] }
+jazzy = { features = ["jazzy", "ros2", "source-roboplan"] }
 
 # Same as above, but building against prebuilt RoboPlan core from conda-forge.
 rolling-conda-roboplan = { features = ["rolling", "ros2", "conda-roboplan"] }
@@ -161,14 +161,12 @@ ros2-interactive-markers = "*"
 ros2-joint-state-broadcaster = "*"
 ros2-joint-trajectory-controller = "*"
 ros2-parallel-gripper-controller = "*"
-ros2-pinocchio = "*"
 ros2-proxsuite = "*"
 ros2-robot-state-publisher = "*"
 ros2-ros2controlcli = "*"
 ros2-rviz2 = "*"
 ros2-sensor-msgs = "*"
 ros2-tf2-eigen = "*"
-ros2-toppra = "*"
 ros2-topic-tools = "*"
 ros2-trajectory-msgs = "*"
 ros2-urdfdom = "*"
@@ -219,13 +217,22 @@ ros2-tl-expected = "*"
 [feature.jazzy.activation.env]
 ROS_DISTRO = "jazzy"
 
+##########################
+## RoboPlan from source ##
+##########################
+[feature.source-roboplan.dependencies]
+# Not in the conda-roboplan environments: conda-forge's roboplan brings its own
+# pinocchio and toppra, whose pins (octomap, libtoppra) can differ from RoboStack's.
+ros2-pinocchio = "*"
+ros2-toppra = "*"
+
 #######################
 ## Prebuilt RoboPlan ##
 #######################
 # Builds against a prebuilt roboplan core from conda-forge instead of
 # cloning/building roboplan from source in the same environment.
 [feature.conda-roboplan.dependencies]
-roboplan-python = ">=0.8.0,<0.9.0"
+roboplan-python = ">=0.9.0,<0.10.0"
 
 [feature.conda-roboplan.activation.env]
 ROBOPLAN_ROS_STABLE_ABI = "ON"
