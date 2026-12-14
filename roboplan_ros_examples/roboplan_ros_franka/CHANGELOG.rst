@@ -2,6 +2,11 @@
 Changelog for package roboplan_ros_franka
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
+Forthcoming
+-----------
+* Convert continuous, planar and floating joints in trajectory conversions (`#94 <https://github.com/open-planning/roboplan-ros/issues/94>`_)
+* Contributors: Michela Cavuoto
+
 0.8.0 (2026-10-31)
 ------------------
 * Use RoboPlan functions to get paths to support conda-forge core installs (`#84 <https://github.com/open-planning/roboplan-ros/issues/84>`_)
