@@ -2,6 +2,9 @@
 Changelog for package roboplan_ros_py
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
+0.9.0 (2026-12-14)
+------------------
+
 0.8.0 (2026-10-31)
 ------------------
 * Remove lingering roboplan_simple_ik references outside tests (`#82 <https://github.com/open-planning/roboplan-ros/issues/82>`_)
